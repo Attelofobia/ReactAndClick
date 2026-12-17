@@ -9,3 +9,8 @@ format_results <- function(df) {
     df$time_clicked <- format(df$time_clicked, "%H:%M:%OS3")
   }
 }
+
+#' @export
+is_empty <- function(df) {
+  nrow(df) == 0
+}

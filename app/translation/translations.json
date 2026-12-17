@@ -1,0 +1,24 @@
+{
+    "languages": ["en", "de"],
+    "translation" : [
+        {   "en": "Language", 
+            "de": "Sprache" 
+        },
+        {
+            "en": "Start Test",
+            "de": "Starte Test"
+        },
+        {
+            "en": "End Test",
+            "de": "Beende Test"
+        },
+        {
+            "en": "See Results",
+            "de": "Siehe Ergebnisse"           
+        },
+        {
+            "en": "Return to Test",
+            "de": "Zurück zum Test"           
+        }
+    ]
+}
