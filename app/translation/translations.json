@@ -19,6 +19,34 @@
         {
             "en": "Return to Test",
             "de": "Zurück zum Test"           
+        },
+        { 
+            "en": "Table", 
+            "de": "Tabelle" 
+        },
+        { 
+            "en": "Over time", 
+            "de": "Verlauf" 
+        },
+        { 
+            "en": "Distribution", 
+            "de": "Verteilung" 
+        },
+        { 
+            "en": "Spread", 
+            "de": "Streuung" 
+        },
+        { 
+            "en": "Hit", 
+            "de": "Treffer" 
+        },
+        { 
+            "en": "Reaction time (ms)", 
+            "de": "Reaktionszeit (ms)" 
+        },
+        { 
+            "en": "Number of hits", 
+            "de": "Anzahl der Treffer" 
         }
     ]
 }
