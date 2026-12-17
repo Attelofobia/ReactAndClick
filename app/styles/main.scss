@@ -1,0 +1,108 @@
+// Colours and sizes
+$primary: #007bc2;
+$primary-dark: darken($primary, 10%);
+$background: #f4f6f8;
+$surface: #ffffff;
+$text: #1f2933;
+$border: #d9dee3;
+$radius: 8px;
+
+body {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 16px;
+  background: $background;
+  color: $text;
+  font-family: "Segoe UI", system-ui, sans-serif;
+}
+
+// Buttons
+.btn-default {
+  margin: 0 8px 12px 0;
+  padding: 8px 20px;
+  border: 1px solid $primary;
+  border-radius: $radius;
+  background: $primary;
+  color: $surface;
+  font-weight: 600;
+  transition: background 0.15s;
+
+  &:hover,
+  &:focus,
+  &:active,
+  &:active:focus {
+    border-color: $primary-dark;
+    background: $primary-dark;
+    color: $surface;
+  }
+
+  &:disabled,
+  &.disabled {
+    border-color: $border;
+    background: $border;
+    color: #7b8794;
+    opacity: 1;
+  }
+}
+
+// Language picker keeps a neutral look
+.bootstrap-select > .btn-default {
+  margin: 0;
+  padding: 6px 12px;
+
+  &,
+  &:hover,
+  &:focus,
+  &:active,
+  &:active:focus {
+    border-color: $border;
+    background: $surface;
+    color: $text;
+  }
+}
+
+// Game board
+[id$="-board"] {
+  margin: 8px auto;
+  overflow: hidden;
+  border-radius: $radius;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2);
+  cursor: crosshair;
+}
+
+// Statistics tabs
+.nav-tabs {
+  margin-bottom: 16px;
+  border-bottom: 2px solid $border;
+
+  > li > a {
+    color: $text;
+  }
+
+  > li.active > a,
+  > li.active > a:hover,
+  > li.active > a:focus {
+    border-color: $border $border transparent;
+    color: $primary;
+    font-weight: 600;
+  }
+}
+
+.tab-content {
+  padding: 16px;
+  border-radius: $radius;
+  background: $surface;
+}
+
+// Results table
+table.table {
+  width: 100%;
+
+  th {
+    border-bottom: 2px solid $primary;
+  }
+
+  tbody tr:nth-child(even) {
+    background: $background;
+  }
+}

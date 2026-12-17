@@ -4,6 +4,7 @@ box::use(
   shiny[tableOutput, tabPanel, tabsetPanel],
   shiny[tagList, actionButton, observeEvent],
   shiny.i18n[Translator],
+  shiny.router[change_page],
 )
 box::use(
   app/logic/dataprocessor,
@@ -14,9 +15,7 @@ box::use(
 ui <- function(id) {
   ns <- NS(id)
 
-  tagList(
-    actionButton(ns("return_btn"), "Return to Test"),
-  )
+  actionButton(ns("return_btn"), i18n$t("Return to Test"))
   tabsetPanel(
     tabPanel(i18n$t("Table"), tableOutput(ns("result_table")), value = "table"),
     tabPanel(i18n$t("Over time"), plotOutput(ns("line")), value = "line"),
@@ -28,7 +27,11 @@ ui <- function(id) {
 #' @export
 server <- function(id, results) {
   moduleServer(id, function(input, output, session) {
-    observeEvent(input$return_btn, change_page("/"))
+    observeEvent(input$return_btn, function() {
+      print("return button pressed!")
+      change_page("/")
+
+    })
     translator <- Translator$new(translation_json_path = "app/translation/translations.json")
 
     # Translates plot labels into this session's language
